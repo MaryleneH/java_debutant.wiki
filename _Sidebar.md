@@ -1,4 +1,4 @@
 # Ressources initiation
 
 ***
-page d'accueil [https://github.com/MaryleneH/java_debutant/wiki]
+[Page d'accueil](https://github.com/MaryleneH/java_debutant/wiki)
