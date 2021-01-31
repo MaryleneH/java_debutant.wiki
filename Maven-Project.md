@@ -4,5 +4,5 @@ Liste des propriétes prédéfinies
 [Propriétes prédéfinies](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html#Available_Variables)   
 
 
-Filtrer les ressources
+Filtrer les ressources   
 [lien vers doc 'filtrer les ressources'](https://maven.apache.org/guides/getting-started/index.html#How_do_I_filter_resource_files)
